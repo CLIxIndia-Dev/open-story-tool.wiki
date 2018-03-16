@@ -6,6 +6,7 @@ Embedding Open Story Tool
 Open Story can be embedded into an activity. When you do this, you can specify two things that are unique to that activity:
 * a starting slideshow file that is preloaded
 * a specified gallery of images
+
 Where do I get the starting slideshow file?
 This part is very easy. Just open any version of Open Story, create the slideshow that you want students to see when they start the activity, and save it. Then put that file in the correct activity folder in unplatform. It can be any type of slideshow file, .cssw, .csst, or .cssv.
 
@@ -24,11 +25,11 @@ To define a gallery, create a subfolder in the OpenStoryTool/images folder. For 
 How to embed the Open Story tool
 To embed the Open Story tool into an activity, create a blank activity page and embed the following code. This will launch the Open Story tool with a blank slideshow and access to the default gallery.
 
-``<iframe src="/modules/OpenStoryTool/index.html" style="width:860px; height:600px" frameBorder="0"></iframe>``
+`<iframe src="/modules/OpenStoryTool/index.html" style="width:860px; height:600px" frameBorder="0"></iframe>`
 
 To specify a starting slideshow and/or a specific gallery, you need to provide the information to the Open Story tool’s code.
 
-<iframe src="/modules/OpenStoryTool/index.html?gallery=birds&file=birds.csst" style="width:860px; height:600px" frameBorder="0"></iframe>
+`<iframe src="/modules/OpenStoryTool/index.html?gallery=birds&file=birds.csst" style="width:860px; height:600px" frameBorder="0"></iframe>`
 
 From this example, replace birds.csst with the name of the starting slideshow you want to use.
 That starting file must be in the same folder as the index.html file. If you don’t include the file parameter, Open Story will start with a blank slideshow by default.
