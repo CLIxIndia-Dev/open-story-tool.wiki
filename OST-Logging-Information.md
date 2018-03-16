@@ -1,0 +1,1 @@
+![Open Story Tool Logging Information](https://www.dropbox.com/s/6gjt0jxyrwt8dd5/Open%20Story%20Tool%20Logging%20Information.docx?dl=0)
