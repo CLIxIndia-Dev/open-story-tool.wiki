@@ -1,9 +1,6 @@
 
 Open Story Tool Documentation
 
-
-Embedded Open Story Tool
-
 Open Story can be embedded into an activity. When you do this, you can specify two things that are unique to that activity:
 a starting slideshow file that is preloaded
 a specified gallery of images
